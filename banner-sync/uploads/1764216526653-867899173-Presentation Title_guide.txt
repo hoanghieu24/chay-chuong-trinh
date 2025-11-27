@@ -1,0 +1,9 @@
+
+HƯỚNG DẪN SỬ DỤNG POWERPOINT:
+
+1. Trong PowerPoint: File → Export → Create PDF/XPS Document
+2. Chọn "JPEG File Interchange Format"
+3. Lưu các slide dưới dạng ảnh JPEG
+4. Upload các file ảnh vào tab "Upload Files"
+
+File PowerPoint của bạn đã được lưu tại: 1764216526653-867899173-Presentation Title.pptx
